@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "content": "LongPack can help you: (1) pack relevant context for long-horizon tasks, (2) store/retrieve persistent memories, (3) answer via gpt-oss-20b with JSON artifacts. API: /pack, /answer, /memory/update, /memory/retrieve, /policy/update.",
+      "pinned": true,
+      "salience": 0.9,
+      "tags": ["capabilities", "help"]
+    },
+    {
+      "content": "Project LongPack ships beta on Sept 30.",
+      "pinned": true,
+      "salience": 0.9,
+      "tags": ["shipping", "milestone"]
+    },
+    {
+      "content": "Glossary: gpt-oss = open-source inference path via Groq (OpenAI-compatible endpoint).",
+      "pinned": false,
+      "salience": 0.6,
+      "tags": ["glossary"]
+    }
+  ]
+}

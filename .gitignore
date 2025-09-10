@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+.cache/
+
+# Data & Models
+/data/*
+!/data/.gitkeep
+!/data/seeds.json
+/models/
+
+# OS
+.DS_Store
+docs/video_script.md

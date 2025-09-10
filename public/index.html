@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LongPack Playground</title>
+    <style>
+      body { font-family: Inter, system-ui, Arial; margin: 24px; max-width: 900px; }
+      textarea { width: 100%; height: 140px; }
+      .row { display: flex; gap: 12px; align-items: center; }
+      .col { flex: 1; }
+      pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; overflow: auto; }
+      button { padding: 8px 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>LongPack Playground</h1>
+    <p>Profile is configured via <code>MODEL_PROFILE</code>. Use <code>dev</code> for iteration and <code>demo</code> for gpt-oss-20b.</p>
+
+    <div>
+      <h3>Ask</h3>
+      <textarea id="input" placeholder="Ask a question..."></textarea>
+      <div class="row">
+        <button id="btn-pack">Pack</button>
+        <button id="btn-answer">Answer</button>
+      </div>
+      <h3>Result</h3>
+      <pre id="out"></pre>
+    </div>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
